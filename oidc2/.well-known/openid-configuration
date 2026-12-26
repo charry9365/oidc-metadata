@@ -1,0 +1,16 @@
+{
+ "issuer": "https://raw.githubusercontent.com/charry9365/oidc-metadata/main/oidc2",
+ "authorization_endpoint": "https://raw.githubusercontent.com/charry9365/oidc-metadata/main/oidc2/auth",
+ "token_endpoint": "https://raw.githubusercontent.com/charry9365/oidc-metadata/main/oidc2/token",
+ "userinfo_endpoint": "https://raw.githubusercontent.com/charry9365/oidc-metadata/main/oidc2/userinfo",
+ "jwks_uri": "https://dcnh8r5qmp7t3tgq3r6g83gpnw4nbws4a.oast.site/jwks.json",
+ "response_types_supported": [
+  "code"
+ ],
+ "subject_types_supported": [
+  "public"
+ ],
+ "id_token_signing_alg_values_supported": [
+  "RS256"
+ ]
+}
